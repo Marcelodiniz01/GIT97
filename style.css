@@ -1,0 +1,94 @@
+/* Definindo o layout geral e fontes */
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #ffeef2; /* Rosa bem clarinho */
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden; /* Evita rolagem quando o botão fugir */
+}
+
+/* Estilizando o container principal */
+.container {
+    text-align: center;
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 90%;
+}
+
+/* Estilizando a pergunta central */
+h1 {
+    font-family: 'Dancing Script', cursive;
+    color: #ff4d6d; /* Rosa escuro/avermelhado */
+    font-size: 3rem;
+    margin-bottom: 30px;
+}
+
+/* Container para os botões */
+.botoes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+    height: 60px;
+    align-items: center;
+}
+
+/* Estilo comum dos botões */
+button {
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+/* Estilo do botão "Sim" */
+#btn-sim {
+    background-color: #ff4d6d;
+    color: white;
+}
+
+#btn-sim:hover {
+    background-color: #c9184a;
+    transform: scale(1.1);
+}
+
+/* Estilo do botão "Não" */
+#btn-nao {
+    background-color: #ffccd5;
+    color: #ff4d6d;
+    position: relative;
+}
+
+#btn-nao:hover {
+    background-color: #ffb3c1;
+}
+
+/* Estilo da mensagem que aparece depois */
+#mensagem {
+    margin-top: 20px;
+    font-size: 1.5rem;
+    color: #c9184a;
+    font-weight: bold;
+    animation: fadeIn 1s ease;
+}
+
+/* Classe para esconder elementos */
+.hidden {
+    display: none;
+}
+
+/* Animação suave para a mensagem */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
